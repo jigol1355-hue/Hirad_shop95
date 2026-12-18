@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf8">
+  <meta name="description" content="هیراد شاپ؛ طراحی و اجرای بادکنک‌آرایی، گل‌آرایی، افتتاحیه، فستیوال و ساخت بوکت در تهران و حومه.">
+  <title>هیراد شاپ | بادکنک‌آرایی و گل‌آرایی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#30272d;--muted:#796d73;--pink:#d98eaa;--pink2:#f8e6ec;--gold:#bd9560;--cream:#fffaf8;--white:#fff;--line:#f0e5e8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:#fffaf8eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem}.brandmark{width:42px;height:42px;border-radius:15px;background:linear-gradient(135deg,#e9b5c7,#c99b6d);display:grid;place-items:center;color:white;font-size:22px;box-shadow:0 6px 18px #d98eaa44}
+    .links{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.links a:hover{color:#bd6f90}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;background:var(--pink);color:white;font-weight:700;box-shadow:0 8px 22px #d98eaa40;transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#c97898}.btn.outline{background:white;color:#a95f7e;border:1px solid #e8c4d1;box-shadow:none}
+    .hero{padding:68px 0 56px;background:radial-gradient(circle at 12% 18%,#f7e6ed 0,transparent 28%),radial-gradient(circle at 90% 65%,#f6eadb 0,transparent 27%)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:44px}
+    .eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:#ad7188;border-radius:99px;padding:5px 14px;font-size:.84rem}
+    h1{font-size:clamp(2rem,4.2vw,3.55rem);line-height:1.45;margin:18px 0 14px;font-weight:800}
+    h1 span{color:#c77d9a}.lead{color:var(--muted);font-size:1.08rem;max-width:570px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+    .hero-photo{position:relative}.hero-photo img{width:100%;height:480px;object-fit:cover;border-radius:34px;box-shadow:0 22px 60px #7e52651c}
+    .floating{position:absolute;bottom:22px;right:-18px;background:white;padding:13px 18px;border-radius:18px;box-shadow:0 10px 35px #49313a1c;font-size:.9rem}
+    .section{padding:70px 0}.section-head{text-align:center;margin:0 auto 34px;max-width:650px}.section-head h2{font-size:clamp(1.6rem,3vw,2.25rem);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.service{background:white;border:1px solid var(--line);border-radius:22px;padding:22px 14px;text-align:center;box-shadow:0 8px 25px #52374708}
+    .service .ico{width:54px;height:54px;border-radius:18px;background:var(--pink2);display:grid;place-items:center;margin:0 auto 12px;font-size:25px}.service h3{font-size:1rem;margin:0 0 4px}.service p{font-size:.82rem;color:var(--muted);margin:0}
+    .gallery-section{background:#fff}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.work{border:0;padding:0;background:#f8edf1;border-radius:22px;overflow:hidden;cursor:pointer;position:relative;min-height:240px}
+    .work img{width:100%;height:100%;min-height:280px;object-fit:cover;display:block;transition:transform .4s}.work:hover img{transform:scale(1.045)}
+    .work span{position:absolute;right:14px;bottom:14px;background:#ffffffed;padding:7px 13px;border-radius:99px;font-size:.86rem;font-weight:700}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}.about-card{background:linear-gradient(145deg,#f8e7ed,#fff4e8);padding:30px;border-radius:28px}.about-card .big{font-size:2.5rem;color:#c77d9a;font-weight:800}.about-text p{color:var(--muted)}
+    .contact{background:#352b32;color:white;border-radius:32px;padding:42px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px}.contact p{color:#e3d8de;margin:5px 0 0}.contact h2{margin:0;font-size:1.8rem}.contact-actions{display:flex;flex-wrap:wrap;gap:10px}.contact .btn{background:#e5a9bd;color:#342832}.contact .btn.outline{background:transparent;color:white;border-color:#85737e}
+    footer{padding:28px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .wa-float{position:fixed;left:18px;bottom:18px;z-index:30;background:#25D366;color:white;border-radius:50px;padding:12px 17px;font-weight:700;box-shadow:0 8px 25px #0002}
+    .lightbox{position:fixed;inset:0;background:#1d171ddf;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.lightbox.open{display:flex}.lightbox img{max-width:min(900px,95vw);max-height:88vh;object-fit:contain;border-radius:16px}.close{position:absolute;top:18px;left:20px;background:white;border:0;border-radius:50%;width:42px;height:42px;font-size:25px;cursor:pointer}
+    @media(max-width:850px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding-top:38px}.hero-photo img{height:390px}.floating{right:12px}.services{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr}.links{gap:12px}.links a:nth-child(2){display:none}}
+    @media(max-width:520px){.nav{height:62px}.brand{font-size:1rem}.brandmark{width:36px;height:36px}.links{font-size:.82rem}.nav>.btn{padding:9px 13px;font-size:.82rem}.hero{padding:34px 0}.hero-photo img{height:330px;border-radius:24px}.section{padding:52px 0}.services{gap:10px}.service{padding:17px 9px}.gallery{gap:10px}.work img{min-height:190px}.contact{padding:28px 22px}.contact h2{font-size:1.45rem}.wa-float{left:12px;bottom:12px}}
+  </style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+  <a class="brand" href="#home"><span class="brandmark">✿</span><span>هیراد شاپ</span></a>
+  <nav class="links"><a href="#services">خدمات</a><a href="#gallery">نمونه‌کارها</a><a href="#about">درباره ما</a><a href="#contact">تماس</a></nav>
+  <a class="btn" href="https://wa.me/989126954156" target="_blank" rel="noopener">سفارش در واتساپ</a>
+</div></header>
+<main id="home">
+  <section class="hero"><div class="wrap hero-grid">
+    <div><span class="eyebrow">✨ لحظه‌های خاص، با طراحی خاص</span>
+      <h1>جشن‌هات رو با <span>هیراد شاپ</span> خاطره‌انگیز کن!</h1>
+      <p class="lead">از بادکنک‌آرایی و گل‌آرایی تا دکور افتتاحیه، فستیوال و بوکت‌های خاص؛ برای ساختن لحظه‌هایی که همیشه در خاطرت می‌مونن.</p>
+      <div class="hero-actions"><a class="btn" href="https://wa.me/989126954156" target="_blank" rel="noopener">💬 مشاوره و سفارش</a><a class="btn outline" href="#gallery">دیدن نمونه‌کارها</a></div>
+    </div>
+    <div class="hero-photo"><img src="images/birthday-kuromi-barcelona.jpg" alt="نمونه بادکنک‌آرایی جشن تولد"><div class="floating">🎈 طراحی متناسب با سلیقه شما</div></div>
+  </div></section>
+  <section class="section" id="services"><div class="wrap">
+    <div class="section-head"><h2>خدمات هیراد شاپ</h2><p>برای هر مناسبت، یک دکور چشم‌نواز و به‌یادماندنی</p></div>
+    <div class="services">
+      <article class="service"><div class="ico">🎈</div><h3>بادکنک‌آرایی</h3><p>تولد و جشن‌های خاص</p></article>
+      <article class="service"><div class="ico">🌸</div><h3>گل‌آرایی</h3><p>چیدمان ظریف و زیبا</p></article>
+      <article class="service"><div class="ico">🎀</div><h3>دکور افتتاحیه</h3><p>برای شروعی باشکوه</p></article>
+      <article class="service"><div class="ico">🎉</div><h3>دکور فستیوال</h3><p>رنگ و انرژی در رویدادها</p></article>
+      <article class="service"><div class="ico">💐</div><h3>ساخت بوکت</h3><p>هدیه‌هایی با سلیقه شما</p></article>
+    </div>
+  </div></section>
+  <section class="section gallery-section" id="gallery"><div class="wrap">
+    <div class="section-head"><h2>گوشه‌ای از نمونه‌کارهای ما</h2><p>برای دیدن هر عکس در اندازه بزرگ، روی آن بزنید.</p></div>
+    <div class="gallery">
+      <button class="work" data-img="images/birthday-kuromi-barcelona.jpg"><img src="images/birthday-kuromi-barcelona.jpg" alt="بادکنک‌آرایی تم کوکومی و بارسلونا" loading="lazy"><span>جشن تولد فانتزی</span></button>
+      <button class="work" data-img="images/paw-patrol.jpg"><img src="images/paw-patrol.jpg" alt="بادکنک‌آرایی تم سگ‌های نگهبان" loading="lazy"><span>تم کودکانه</span></button>
+      <button class="work" data-img="images/flower-arch.jpg"><img src="images/flower-arch.jpg" alt="گل‌آرایی طاق گل" loading="lazy"><span>گل‌آرایی</span></button>
+      <button class="work" data-img="images/racing-birthday.jpg"><img src="images/racing-birthday.jpg" alt="دکور تولد با تم ماشین مسابقه" loading="lazy"><span>تم ماشین مسابقه</span></button>
+      <button class="work" data-img="images/pocoyo-birthday.jpg"><img src="images/pocoyo-birthday.jpg" alt="بادکنک‌آرایی تم پوکویو" loading="lazy"><span>تم پوکویو</span></button>
+    </div>
+  </div></section>
+  <section class="section" id="about"><div class="wrap about-grid">
+    <div class="about-card"><div class="big">Hirad Shop</div><div>زیباییِ جشن شما، هنرِ ماست 💗</div><p>با ترکیب رنگ‌ها، جزئیات و ایده‌های خلاقانه، فضای جشن شما را به یک قاب خاطره‌انگیز تبدیل می‌کنیم.</p></div>
+    <div class="about-text"><div class="section-head" style="text-align:right;margin:0 0 12px"><h2>درباره هیراد شاپ</h2></div><p>در هیراد شاپ تلاش می‌کنیم برای هر جشن و مناسبتی، دکوری هماهنگ با سلیقه و خواسته شما طراحی کنیم؛ از جشن تولدهای کودکانه و بزرگسال تا افتتاحیه‌ها و مراسم‌های ویژه.</p><p>برای هماهنگی، دریافت مشاوره و ثبت سفارش از طریق تماس یا واتساپ با ما در ارتباط باشید.</p><a class="btn" href="https://www.instagram.com/hirad_shop95/" target="_blank" rel="noopener">مشاهده اینستاگرام</a></div>
+  </div></section>
+  <section class="section" id="contact"><div class="wrap"><div class="contact">
+    <div><h2>برای جشن بعدی‌ات برنامه داریم! 🎈</h2><p>برای مشاوره و ثبت سفارش با هیراد شاپ در تماس باش.</p><p style="font-size:1.2rem;font-weight:700;direction:ltr;text-align:right;margin-top:12px">۰۹۱۲۶۹۵۴۱۵۶</p></div>
+    <div class="contact-actions"><a class="btn" href="tel:+989126954156">📞 تماس مستقیم</a><a class="btn outline" href="https://wa.me/989126954156" target="_blank" rel="noopener">واتساپ</a></div>
+  </div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© هیراد شاپ | تمامی حقوق محفوظ است.</span><span>اینستاگرام: <a href="https://www.instagram.com/hirad_shop95/" target="_blank" rel="noopener">@hirad_shop95</a></span></div></footer>
+<a class="wa-float" href="https://wa.me/989126954156" target="_blank" rel="noopener">واتساپ ✆</a>
+<div class="lightbox" id="lightbox" aria-label="نمایش تصویر بزرگ"><button class="close" aria-label="بستن">×</button><img src="" alt="نمایش بزرگ نمونه‌کار"></div>
+<script>
+  const box=document.getElementById('lightbox'), big=box.querySelector('img');
+  document.querySelectorAll('.work').forEach(item=>item.addEventListener('click',()=>{big.src=item.dataset.img;box.classList.add('open')}));
+  box.addEventListener('click',e=>{if(e.target===box||e.target.classList.contains('close'))box.classList.remove('open')});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')box.classList.remove('open')});
+</script>
+</body></html>
